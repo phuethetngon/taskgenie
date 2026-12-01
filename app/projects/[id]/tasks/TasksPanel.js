@@ -613,14 +613,17 @@ async function updateTaskStatus(task, newStatus) {
                   Due Date (optional)
                 </label>
 
-                <input
-                  id="taskDueDate"
-                  type="date"
-                  name="dueDate"
-                  value={form.dueDate}
-                  onChange={handleChange}
-                  className={inputStyle}
-                />
+                
+<input
+  id="taskDueDate"
+  type="date"
+  name="dueDate"
+  value={form.dueDate}
+  onChange={handleChange}
+  onClick={(e) => e.currentTarget.showPicker?.()}
+  className={inputStyle}
+/>
+
               </div>
 
               {members.length === 0 && (

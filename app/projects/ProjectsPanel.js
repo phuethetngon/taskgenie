@@ -392,14 +392,17 @@ export default function ProjectsPanel({ role, userId }) {
                     Due Date (optional)
                   </label>
 
-                  <input
-                    id="dueDate"
-                    type="date"
-                    name="dueDate"
-                    value={form.dueDate}
-                    onChange={handleChange}
-                    className={inputStyle}
-                  />
+                
+<input
+  id="dueDate"
+  type="date"
+  name="dueDate"
+  value={form.dueDate}
+  onChange={handleChange}
+  onClick={(e) => e.currentTarget.showPicker?.()}
+  className={inputStyle}
+/>
+
                 </div>
               </div>
 
